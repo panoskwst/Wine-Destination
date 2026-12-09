@@ -61,6 +61,15 @@ export default {
         dest: "Αργολίδα",
         wineries: [
             {
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/skourashome.webp",
+                alt: "Κτήμα Σκούρα",
+                kicker: "Μαλανδρένι Άργος",
+                h3: "Κτήμα Σκούρα",
+                content: "Με αμπελώνες στην ευρύτερη περιοχή του Άργους και των Μυκηνών, το οινοποιείο διαθέτει χώρο γευσιγνωσίας, όπου οι επισκέπτες μπορούν να γνωρίσουν τις ετικέτες του και τη φιλοσοφία της παραγωγής του. Η επίσκεψη συνδυάζεται ιδανικά με μια περιήγηση στον αρχαιολογικό χώρο των Μυκηνών.",
+                link: "https://www.youweekly.gr/article/entertainment/travel/ktima-skoura-apo-tous-abelones-tis-peloponnisou-sti-diethni-skini-tou-krasiou",
+                cta: "Δες Εδώ →"
+            },
+            {
                 image: "https://www.youweekly.gr/wp-content/uploads/2026/11/winosophy.webp",
                 alt: "Koroniotis Winery",
                 kicker: "Πανόραμα Άργους",
@@ -71,9 +80,6 @@ export default {
             },
         ],
         seeAlso: [
-            {
-                name: "Κτήμα Σκούρα – Μαλανδρένι",
-            },
             {
                 name: "Κτήμα Κοντοβράκη – Κρανίδι",
             },
