@@ -60,13 +60,13 @@ export default {
         dest: "Νοτιοανατολική Αττική",
         wineries: [
             {
-                image: "https://www.youweekly.gr/wp-content/uploads/2026/11/mylonaswinery.webp",
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/mylonaswinerylandingpage.webp",
                 alt: "Mylonas Winery",
                 kicker: "Κερατέα",
                 h3: "Mylonas Winery",
-                content: "Με οικογενειακή οινοποιητική ιστορία που ξεκινά το 1917, το οινοποιείο αναδεικνύει τις διαφορετικές εκφράσεις του Σαββατιανού, επενδύοντας παράλληλα στην αξιοποίηση γηγενών ελληνικών ποικιλιών.",
-                // link: "https://www.youweekly.gr/article/entertainment/travel/oinopoieio-papagiannakos-to-proto-vioklimatiko-oinopoieio-tis-elladas-molis-30-lepta-apo-tin-athina",
-                // cta: "Δες Εδώ →"
+                content: "Στους πετρώδεις αμπελώνες της Λαυρεωτικής, κάτω από τον αττικό ήλιο και με την ευεργετική επίδραση της θαλάσσιας αύρας του Αιγαίου, το Mylonas Winery γράφει τη δική του ιστορία στον ελληνικό αμπελώνα από το 1917.",
+                link: "https://www.youweekly.gr/article/entertainment/travel/mylonas-winery-perissotero-apo-enan-aiona-oinikis-istorias-stin-kardia-tou-attikou-abelona",
+                cta: "Δες Εδώ →"
             },
         ],
         seeAlso: [
