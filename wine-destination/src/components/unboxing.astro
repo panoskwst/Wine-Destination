@@ -1,0 +1,142 @@
+---
+
+interface Videos {
+    iframe: string;
+    title: string;
+    h3: string;
+    p: string;
+}
+interface Props {
+    h2: string;
+    p: string;
+    videos: Videos[];
+}
+const {h2, p, videos} = Astro.props;
+---
+
+<section id="unboxing" class="unboxing has-pagination">
+	<div class="container">
+		<div class="unboxing__intro">
+			<h2 class="unboxing__title">{h2}</h2>
+			<p>{p}</p>
+		</div>
+		<div style="--swiper-pagination-color: #fff" class="unboxing__slider">
+			<div class="slider-wrapper">
+                {videos.map(({iframe, title, h3, p}, index) =>
+                    <div class="slide" id={`slide-${index}`}>
+                        <article class="unboxing-article wine-destination-card">
+                            <div class="wine-destination-card__image-container">
+                                <iframe width="458" height="815" src={iframe} title={title} frameborder="0" style="width:100%; aspect-ratio:13/16; height:auto;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+                            </div>
+                            <div class="wine-destination-card__content">
+                                <h3 class="wine-destination-card__subtitle">{h3}</h3>
+                                <p class="wine-destination-card__title">{p}</p>
+                            </div>
+                        </article>
+                    </div>                
+                )}
+			</div>
+        </div>
+	</div>
+</section>
+
+<style>
+    .unboxing {
+        text-align: center;
+        color: #fff;
+        background-color: #f7f1e8;
+    }
+    .unboxing__title {
+        padding: 40px 0 15px;
+        color: #d6b878;
+    }
+    .unboxing__intro p {
+        font-size: clamp(18px, 2.3vw, 24px);
+    }
+    .slider-wrapper {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        align-items: flex-start;
+    }
+    .slide {
+        flex: 0 0 calc(100% / 4 - 30px);
+        scroll-snap-align: start;
+        min-height: 300px;
+        margin-right: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 18px;
+        text-align: center;
+        background-size: cover;
+        background-position: center;
+    }
+    .slider-navigation {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+    }
+    .slider-navigation a {
+        display: grid;
+        place-items: center;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: #d6b878;
+        color: #fff;
+        text-decoration: none;
+        font-size: 24px;
+    }
+    .wine-destination-card__image-container {
+        position: relative;
+        background-color: rgba(63, 13, 26, .12);
+        border-radius: 15px;
+        overflow: hidden;
+    }
+    .wine-destination-card__subtitle {
+        color: #fff;
+        margin-bottom: 20px;
+        font-size: 22px;
+        font-weight: 700;
+        text-align: left;
+    }
+    .wine-destination-card__title {
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 20px;
+    }
+    .container {
+        background-color: #722c2f;
+    }
+    @media (max-width: 850px) { 
+        .slide {
+            flex: 0 0 100%;
+        }
+    }
+    /* .unboxing.has-pagination .slider-wrapper {
+        
+        scroll-marker-group: after;
+        
+    }
+    .unboxing.has-pagination .slide::scroll-marker {
+        content: "";
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: #b9a99a;
+        margin: 15px 6px;
+        cursor: pointer;
+        transition: background-color .3s ease;
+    }
+    .unboxing.has-pagination .slide::scroll-marker:target-current {
+        background-color: #d6b878;
+    }
+    .unboxing.has-pagination .slider-wrapper::scroll-marker-group {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    } */
+</style>

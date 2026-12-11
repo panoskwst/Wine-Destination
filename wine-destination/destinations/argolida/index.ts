@@ -1,3 +1,6 @@
+import Unboxing from "../../src/components/unboxing.astro";
+import WineEdit from "../../src/components/wineEdit.astro";
+
 export default {
     id: "ar",
     title: "Από τους αμπελώνες του Άργους στο τραπέζι του Ναυπλίου",
@@ -28,6 +31,7 @@ export default {
         state: "Αργολίδα",
         h1: "Από τους αμπελώνες του Άργους στο Ναύπλιο",
         lead: "Μια οινοτουριστική διαδρομή με ιστορία, γαστρονομία και θαλασσινή αύρα",
+        link: "https://www.youweekly.gr/article/entertainment/travel/argolida-ena-taxidi-me-aroma-krasiou-istorias-kai-thalassas",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/argolidamain.webp",
     },
     facts: [
@@ -69,19 +73,35 @@ export default {
                 link: "https://www.youweekly.gr/article/entertainment/travel/ktima-skoura-apo-tous-abelones-tis-peloponnisou-sti-diethni-skini-tou-krasiou",
                 cta: "Δες Εδώ →"
             },
-            {
-                image: "https://www.youweekly.gr/wp-content/uploads/2026/11/winosophy.webp",
-                alt: "Koroniotis Winery",
-                kicker: "Πανόραμα Άργους",
-                h3: "Koroniotis Winery",
-                content: "Με αμπελώνες στην ευρύτερη περιοχή του Άργους και των Μυκηνών, το οινοποιείο διαθέτει χώρο γευσιγνωσίας, όπου οι επισκέπτες μπορούν να γνωρίσουν τις ετικέτες του και τη φιλοσοφία της παραγωγής του. Η επίσκεψη συνδυάζεται ιδανικά με μια περιήγηση στον αρχαιολογικό χώρο των Μυκηνών.",
-                // link: "https://www.youweekly.gr/article/entertainment/travel/kourtesis-wine-estate-o-makis-kourtesis-dinei-nea-pnoi-stin-oiniki-paradosi-tis-androu-kai-mas-systinei-mia-diaforetiki-plevra-tou-nisiou",
-                // cta: "Δες Εδώ →"
-            },
         ],
         seeAlso: [
             {
                 name: "Κτήμα Κοντοβράκη – Κρανίδι",
+            },
+            {
+                name: "Οινοποιία Παπαντώνη – Άργος",
+            },
+            {
+                name: "Οινοποιείο Κορωνιώτη – Πανόραμα Άργους",
+            },
+            {
+                name: "Οινοποιείο Όψιμος – Γυμνό",
+            },
+        ],
+    },
+    wineEdit: {
+        h2: "The wine Edit",
+        content: "Η επιμελημένη επιλογή κρασιών",
+        dest: "",
+        shops: [
+            {
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/periklis-winosophy.webp",
+                alt: "Periklis Winosophy",
+                kicker: "Nαύπλιο",
+                h3: "Periklis Winosophy",
+                content: "Στην καρδιά της πόλης, ο Περικλής Μπελίτσος έχει δημιουργήσει την Periklis Winosophy, μια σύγχρονη κάβα με ξεχωριστή ταυτότητα, στην οποία η γνώση γύρω από το κρασί συναντά την εξειδικευμένη εξυπηρέτηση και την υψηλή ποιότητα.",
+                link: "https://www.youweekly.gr/article/entertainment/travel/periklis-winosophy-ena-synarpastiko-taxidi-ston-kosmo-tou-krasiou-me-afetiria-to-nafplio",
+                cta: "Δες εδώ",
             },
         ],
     },
@@ -89,7 +109,7 @@ export default {
         h2: "Η εμπειρία πέρα από το ποτήρι",
         feature: [
             {
-                image: "https://www.youweekly.gr/wp-content/uploads/2026/11/Bounos.webp",
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/argolida-dine.webp",
                 eyebrow: "Wine & Dine",
                 h3: "Γευστικές στάσεις με άρωμα Αργολίδας",
                 content: "Η γαστρονομική ταυτότητα της Αργολίδας συνδυάζει τις γεύσεις της ενδοχώρας με τους θησαυρούς της θάλασσας. Στο Άργος και στα γύρω χωριά πρωταγωνιστούν τα κρεατικά, τα μαγειρευτά, το ελαιόλαδο και τα προϊόντα της εύφορης αργολικής γης, ενώ στο Ναύπλιο, την Επίδαυρο, την Ερμιόνη και το Πόρτο Χέλι την τιμητική τους έχουν τα φρέσκα ψάρια και τα θαλασσινά.Στο λιμάνι του Ναυπλίου, ο Μπούνος Ψαροσαβούρα αποτελεί μια διαχρονική επιλογή για τους λάτρεις των θαλασσινών, με μια ανανεωμένη λίστα κρασιών που συμπληρώνει τη γαστρονομική εμπειρία. Μια διαφορετική οινική στάση αποτελεί το Periklis Winosophy, η κάβα του Περικλή Μπελίτσου, με επιλεγμένες ετικέτες από τον ελληνικό και τον διεθνή αμπελώνα, ιδιαίτερα προϊόντα και προτάσεις για δώρα." ,
@@ -99,8 +119,44 @@ export default {
                 eyebrow: "Stay & Wine",
                 h3: "Διαμονή ανάμεσα στην ιστορία και τη φύση",
                 list: [
-                    "<b>Perivoli Country Hotel & Retreat – Πυργιώτικα Ναυπλίου:</b> Μια ιδιαίτερη πρόταση διαμονής κοντά στο Ναύπλιο, που συνδυάζει την επαφή με τη φύση και τη χαλάρωση με οργανωμένες οινικές εμπειρίες, όπως επισκέψεις σε αμπελώνες, ξεναγήσεις και γευσιγνωσίες.",
+                    "Στην καρδιά της παλιάς πόλης του Ναυπλίου, το <b>3Sixty Hotel & Suites</b> και το <b>3Sixty Grill Dining & Wine Bar</b> συνδυάζουν την εκλεπτυσμένη φιλοξενία με την υψηλή γαστρονομία, την ιδιαίτερη αισθητική και την κουλτούρα του καλού κρασιού, προσφέροντας μια ολοκληρωμένη εμπειρία διαμονής και απόλαυσης σε έναν από τους πιο γοητευτικούς προορισμούς της Ελλάδας.",
                 ]
+            },
+        ],
+    },
+    unboxing: {
+        h2: "Unboxing experience",
+        p: "Ο Τάσος Δούσης μας παρουσιάζει ξεχωριστές ετικέτες",
+        videos: [
+            {
+                iframe: "https://www.youtube.com/embed/7p9jdWZY62s",
+                title: "Avantis Unboxing Experience",
+                h3: "Κτήμα Αβαντίς - Εύβοια",
+                p: "Ο Τάσος Δούσης μάς γνωρίζει την ιστορία και τα ξεχωριστά κρασιά του Κτήματος Αβαντίς",
+            },
+            {
+                iframe: "https://www.youtube.com/embed/RkvczEzhfp8",
+                title: "Barafakas Unboxing Experience",
+                h3: "Οινοποιείο Μπαραφάκα - Νεμέα",
+                p: "Ο Τάσος Δούσης ανακαλύπτει τα κρασιά του Οινοποιείου Μπαραφάκα σε ένα ξεχωριστό wine unboxing",
+            },
+            {
+                iframe: "https://www.youtube.com/embed/n2pLmTpYz9s",
+                title: "Nico Lazaridi Unboxing Experience",
+                h3: "Château Nico Lazaridi - Δράμα",
+                p: "Ο Τάσος Δούσης μάς ταξιδεύει στον κόσμο των εκλεκτών κρασιών του Château Nico Lazaridi",
+            },
+            {
+                iframe: "https://www.youtube.com/embed/ilSoFcqmWvU",
+                title: "Semeli Unboxing Experience",
+                h3: "Semeli Estate - Νεμέα",
+                p: "Ο Τάσος Δούσης μάς μυεί στον κόσμο του κρασιού μέσα από τις δημιουργίες του Κτήματος Σεμέλη",
+            },
+            {
+                iframe: "https://www.youtube.com/embed/lPmwL_eNi8Q",
+                title: "Monsieur Nicolas Story",
+                h3: "Winery Monsieur Nicolas - Καρδίτσα",
+                p: "Ο Τάσος Δούσης ξετυλίγει τις οινικές εκπλήξεις του Winery Monsieur Nicolas",
             },
         ],
     },

@@ -1,0 +1,74 @@
+---
+
+interface Shops {
+    image: string;
+    alt: string;
+    kicker: string;
+    h3: string;
+    content: string;
+    picking?: string;
+    link: string;
+    cta: string;
+}
+interface Props {
+    h2: string;
+    content: string;
+    dest: string;
+    shops: Shops[];
+}
+const {h2, content, dest, shops} = Astro.props;
+---
+
+<section class="section-soft" id="shoping">
+    <div class="container">
+        <div class="section-head">
+            <p class="eyebrow"> Shopping experience</p>
+            <h2>{h2}</h2>
+            <p>{content}</p>
+        </div>
+        <div class="cards">
+            {shops.map(({image, alt, kicker, h3, content, picking, link, cta }) =>
+                <article class="card">
+                    <img class="card-image" src={image} alt={alt} />
+                    <div class="card-body">
+                        <div class="card-kicker">{kicker}</div>
+                        <h3>{h3}</h3>
+                        <p>{content}</p>
+                        {picking && <p class="shop-pick"><strong>Τι να δοκιμάσετε:</strong> {picking}</p>}
+                        <a class="text-link" href={link} target="_blank" rel="noopener">{cta}</a>
+                    </div>
+                </article>
+            )}
+        </div>
+    </div>
+</section>
+
+<style>
+    .card-image {
+        max-width: 400px;
+        max-height: 218px;
+        object-fit: cover;
+        margin: auto;
+    }
+    .text-link {
+        color: var(--wine);
+        font-weight: 800;
+        text-decoration: none;
+    }
+    .wine-pick {
+        margin-top: 17px;
+        padding: 15px;
+        border-left: 3px solid var(--rose);
+        border-radius: 0 12px 12px 0;
+        background: var(--cream);
+        color: var(--ink);
+        font-size: .86rem;
+    }
+    .winery-list {
+        list-style: none;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        border-bottom: 3px solid var(--cream);
+        color: var(--ink);
+    }
+</style>
