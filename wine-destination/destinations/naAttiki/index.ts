@@ -28,6 +28,8 @@ export default {
         h1: "Από τα αμπέλια της Κερατέας μέχρι το Σούνιο",
         lead: "Η Νοτιοανατολική Αττική αποκαλύπτει έναν ξεχωριστό οινοτουριστικό προορισμό, όπου οι αμπελώνες συναντούν τη θάλασσα, την τοπική γαστρονομία και τη μακραίωνη ιστορία της Λαυρεωτικής.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/mainfoto.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/notioanatoliki-attiki-apo-to-savvatiano-tis-kerateas-ston-kolpo-tis-anavyssou-kai-sto-teleftaio-fos-tou-souniou",
+        cta: "Ταξιδέψαμε και σας προτείνουμε",
     },
     facts: [
         {

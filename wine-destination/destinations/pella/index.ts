@@ -28,6 +28,8 @@ export default {
         h1: "Οινοδιαδρομές με άρωμα παράδοσης",
         lead: "Από την Αρχαία Πέλλα και τους αμπελώνες της Αλμωπίας μέχρι τα Λουτρά Πόζαρ, μια διαδρομή που συνδυάζει κρασί, ιστορία, γαστρονομία και φύση.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/kentriki-pella.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/pella-sta-monopatia-tou-krasiou-oi-abelones-kai-ta-oinopoieia-pou-axizei-na-anakalypseis",
+        cta: "Ταξιδέψαμε και σας προτείνουμε",
     },
     facts: [
         {

@@ -29,6 +29,8 @@ export default {
         h1: "Μια απόδραση με επίκεντρο το κρασί",
         lead: "Η Κορινθία αποκαλύπτει την οινική της ταυτότητα μέσα από μια συναρπαστική διαδρομή που συνδέει τις ακτές του Κορινθιακού με τα αμπελοτόπια και τα παραδοσιακά χωριά της ορεινής ενδοχώρας.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/korinthosmain.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/korinthia-apo-ta-abelia-tou-korinthiakou-stis-oreines-apodraseis-tou-feneou",
+        cta: "Ταξιδέψαμε και σας προτείνουμε",
     },
     facts: [
         {

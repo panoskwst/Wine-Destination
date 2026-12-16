@@ -28,6 +28,8 @@ export default {
         h1: "Οι αμπελώνες και τα wine spots της",
         lead: "Από τους αμπελώνες της Επανομής μέχρι τα σύγχρονα wine bars του κέντρου, η Θεσσαλονίκη συνδυάζει το καλό κρασί με τη γαστρονομία, την ιστορία και την κοσμοπολίτικη ατμόσφαιρα.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/thessaloniki.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/thessaloniki-kai-epanomi-i-idaniki-oiniki-apodrasi-osa-prepei-na-gnorizeis-gia-ton-abelona-tis-periochis",
+        cta: "Ταξιδέψαμε και σας προτείνουμε",
     },
     facts: [
         {

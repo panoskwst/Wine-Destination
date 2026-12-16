@@ -26,6 +26,8 @@ export default {
     hero: {
         state: "Σαντορίνη",
         h1: "Οινική εξερεύνηση στην καρδιά της Καλντέρας",
+        link: "https://www.youweekly.gr/article/entertainment/travel/santorini-anamesa-sta-ifaisteiaka-abelia-kai-tis-gefseis-tou-aigaiou",
+        cta: "Ταξιδέψαμε και σας προτείνουμε",
         lead: "Η Σαντορίνη μάς ταξιδεύει στην πατρίδα του Ασύρτικου, εκεί όπου ο ηφαιστειακός αμπελώνας συναντά τη μοναδική θέα της Καλντέρας, την ιστορία και τη γαστρονομία.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/sanorini.webp",
     },

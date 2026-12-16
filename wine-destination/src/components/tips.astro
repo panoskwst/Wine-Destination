@@ -2,6 +2,8 @@
 interface Tips{
     h3: string;
     content: string;
+    image?: string;
+    alt?: string;
 }
 interface Props {
     h2: string;
@@ -17,8 +19,11 @@ const {h2, tips} = Astro.props;
             <h2>{h2}</h2>
         </div>
         <div class="tips">
-            {tips.map(({h3, content}) =>
+            {tips.map(({h3, content, image, alt}) =>
                 <article class="tip card">
+                    {image && (
+                       <img class="card-image" src={image} alt={alt} /> 
+                    )}
                     <h3>{h3}</h3>
                     <p>{content}</p>
                 </article>

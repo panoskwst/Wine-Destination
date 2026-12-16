@@ -28,6 +28,8 @@ export default {
         h1: "Στα μονοπάτια του κρασιού",
         lead: "Τα Μεσόγεια Αττικής αποκαλύπτουν μια λιγότερο γνωστή πλευρά της πρωτεύουσας, άρρηκτα συνδεδεμένη με την ιστορία του ελληνικού κρασιού",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/mesogeia.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/mesogeia-kouvalaei-aiones-abelourgias-kai-pantrevei-tin-paradosi-me-ti-sygchroni-oinopoiisi",
+        cta: "Ταξιδέψαμε και σας προτείνουμε",
     },
     facts: [
         {

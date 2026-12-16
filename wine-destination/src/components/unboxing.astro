@@ -59,6 +59,7 @@ const {h2, p, videos} = Astro.props;
         scroll-snap-type: x mandatory;
         scroll-behavior: smooth;
         align-items: flex-start;
+        justify-content: center;
     }
     .slide {
         flex: 0 0 calc(100% / 4 - 30px);
@@ -114,6 +115,7 @@ const {h2, p, videos} = Astro.props;
     @media (max-width: 850px) { 
         .slide {
             flex: 0 0 100%;
+            margin: auto;
         }
     }
     /* .unboxing.has-pagination .slider-wrapper {
