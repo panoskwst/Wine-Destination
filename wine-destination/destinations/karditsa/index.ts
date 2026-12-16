@@ -28,6 +28,8 @@ export default {
         h1: "Ένας τόπος με ξεχωριστή οινική ταυτότητα",
         lead: "Η Λίμνη Πλαστήρα αποκαλύπτει τον οινικό θησαυρό της Καρδίτσας, εκεί όπου οι αμπελώνες συναντούν την ορεινή φύση, την παράδοση και την αυθεντική γαστρονομία.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/limniplastira.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/karditsa-kai-limni-plastira-ena-taxidi-pou-odigei-sto-potiri",
+        cta: "Ταξιδέψαμε και σας προτείνουμε"
     },
     facts: [
         {

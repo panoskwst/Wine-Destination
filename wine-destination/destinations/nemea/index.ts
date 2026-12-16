@@ -28,6 +28,8 @@ export default {
         h1: "Εκεί όπου γεννιέται το Αγιωργίτικο",
         lead: "Η Νεμέα μάς ταξιδεύει στην πατρίδα του Αγιωργίτικου, εκεί όπου οι αμπελώνες συναντούν την ιστορία, τη γαστρονομία και την αυθεντική φιλοξενία.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/nemea-new.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/nemea-to-taxidi-archizei-ston-abelona-kai-synechizetai-sto-trapezi",
+        cta: "Ταξιδέψαμε και σας προτείνουμε"
     },
     facts: [
         {

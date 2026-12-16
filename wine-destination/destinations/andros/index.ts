@@ -29,6 +29,8 @@ export default {
         h1: "Ανακαλύψτε την οινική της ταυτότητα",
         lead: "Από τα αιωνόβια αμπέλια και τις σπάνιες τοπικές ποικιλίες μέχρι τα boutique οινοποιεία, η Άνδρος συνδυάζει το κρασί με τη φύση, την παράδοση και τη γαστρονομία.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/andros.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/andros-anakalyptontas-to-nisi-mesa-apo-to-krasi-kai-tis-gefseis-tou",
+        cta: "Ταξιδέψαμε και σας προτείνουμε"
     },
     facts: [
         {

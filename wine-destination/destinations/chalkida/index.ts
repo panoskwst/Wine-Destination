@@ -28,6 +28,8 @@ export default {
         h1: "Οι οινικοί θησαυροί του Ληλάντιου Πεδίου",
         lead: "Η Χαλκίδα μάς προσκαλεί σε μια ξεχωριστή οινική απόδραση, εκεί όπου οι αμπελώνες του Ληλάντιου Πεδίου συναντούν τη θάλασσα, τη γαστρονομία και την ιστορία.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/chalkida.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/chalkida-kai-lilantio-pedio-apo-to-abeli-os-ti-thalassa",
+        cta: "Ταξιδέψαμε και σας προτείνουμε"
     },
     facts: [
         {

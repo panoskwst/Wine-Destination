@@ -28,6 +28,8 @@ export default {
         h1: "Στους αμπελώνες του Αττάβυρου",
         lead: "Η Ρόδος αποκαλύπτει την οινική της παράδοση, εκεί όπου οι αμπελώνες του Αττάβυρου συναντούν την ιστορία, τη θάλασσα και την αυθεντική γαστρονομία.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/rhodes.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/rodos-mia-oiniki-diadromi-stous-propodes-tou-attavyrou",
+        cta: "Ταξιδέψαμε και σας προτείνουμε"
     },
     facts: [
         {

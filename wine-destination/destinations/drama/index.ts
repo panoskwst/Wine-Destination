@@ -28,6 +28,8 @@ export default {
         h1: "Μια διαδρομή στον κόσμο του κρασιού",
         lead: "Η Δράμα μάς ταξιδεύει στον σύγχρονο ελληνικό αμπελώνα, συνδυάζοντας κρασί, γαστρονομία, τέχνη και φύση.",
         image: "https://www.youweekly.gr/wp-content/uploads/2026/11/kentriki-Drama-2.webp",
+        link: "https://www.youweekly.gr/article/entertainment/travel/drama-ena-taxidi-stous-dromous-tou-krasiou-kai-tis-fysis",
+        cta: "Ταξιδέψαμε και σας προτείνουμε"
     },
     facts: [
         {
