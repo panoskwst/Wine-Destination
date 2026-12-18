@@ -110,13 +110,14 @@ export default {
         h2: "Η εμπειρία πέρα από το ποτήρι",
         feature: [
             {
-                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/argolida-dine.webp",
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/poynos_____eksw.webp",
+                // link: "https://www.youweekly.gr/article/entertainment/travel/aivalis-boutique-winery-i-nemea-apokalyptei-ton-pio-eklekto-oiniko-tis-charaktira",
                 eyebrow: "Wine & Dine",
                 h3: "Γευστικές στάσεις με άρωμα Αργολίδας",
                 content: "Η γαστρονομική ταυτότητα της Αργολίδας συνδυάζει τις γεύσεις της ενδοχώρας με τους θησαυρούς της θάλασσας. Στο Άργος και στα γύρω χωριά πρωταγωνιστούν τα κρεατικά, τα μαγειρευτά, το ελαιόλαδο και τα προϊόντα της εύφορης αργολικής γης, ενώ στο Ναύπλιο, την Επίδαυρο, την Ερμιόνη και το Πόρτο Χέλι την τιμητική τους έχουν τα φρέσκα ψάρια και τα θαλασσινά.Στο λιμάνι του Ναυπλίου, ο Μπούνος Ψαροσαβούρα αποτελεί μια διαχρονική επιλογή για τους λάτρεις των θαλασσινών, με μια ανανεωμένη λίστα κρασιών που συμπληρώνει τη γαστρονομική εμπειρία. Μια διαφορετική οινική στάση αποτελεί το Periklis Winosophy, η κάβα του Περικλή Μπελίτσου, με επιλεγμένες ετικέτες από τον ελληνικό και τον διεθνή αμπελώνα, ιδιαίτερα προϊόντα και προτάσεις για δώρα." ,
             },
             {
-                image: "https://www.youweekly.gr/wp-content/uploads/2026/11/perivoli_countryhotel.webp",
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/argolida-dine.webp",
                 eyebrow: "Stay & Wine",
                 h3: "Διαμονή ανάμεσα στην ιστορία και τη φύση",
                 list: [

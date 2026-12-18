@@ -88,6 +88,15 @@ export default {
                 link: "https://www.youweekly.gr/article/entertainment/travel/gaia-wines-i-ellada-tou-krasiou-apo-tis-plagies-tis-nemeas-mechri-tin-ifaistieaki-santorini",
                 cta: "Δες Εδώ →"
             },
+            {
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/11/gaiapeople.webp",
+                alt: "Gaia Wines",
+                kicker: "Νεμέα",
+                h3: "Gaia Wines",
+                content: "Ένα πρωτοποριακό οινοποιείο που αναδεικνύει τον πλούτο του ελληνικού αμπελώνα μέσα από ξεχωριστές ετικέτες.",
+                link: "https://www.youweekly.gr/article/entertainment/travel/gaia-wines-i-ellada-tou-krasiou-apo-tis-plagies-tis-nemeas-mechri-tin-ifaistieaki-santorini",
+                cta: "Δες Εδώ →"
+            },
         ],
         seeAlso: [
             {
@@ -211,7 +220,7 @@ export default {
                 link: "https://www.youweekly.gr/article/entertainment/hot-spots/estiatorio-sofos-ena-istoriko-steki-me-sygchroni-gastronomiki-taftotita",
                 eyebrow: "Wine & Dine",
                 h3: "Γευστικές στάσεις",
-                content: "Στη Νεμέα, το εστιατόριο Σοφός ξεχωρίζει για τη σύγχρονη ελληνική κουζίνα, ενώ το Danaos & Anastasis αποτελεί αγαπημένη επιλογή για παραδοσιακά μαγειρευτά. Το Οίνος και Έλαιος προτείνει κρεατικά και ελληνικές γεύσεις, το Efi's στην Αρχαία Νεμέα είναι ιδανικό μετά την επίσκεψη στον αρχαιολογικό χώρο, ενώ ο Βράχος προσφέρει τοπικές γεύσεις στην πλατεία της Νεμέας." 
+                content: "Στη Νεμέα, <a href='https://www.youweekly.gr/article/entertainment/hot-spots/estiatorio-sofos-ena-istoriko-steki-me-sygchroni-gastronomiki-taftotita'>το εστιατόριο Σοφός</a> ξεχωρίζει για τη σύγχρονη ελληνική κουζίνα, ενώ τα <b>«17 Χωριά»</b> έχουν έντονη οινική ταυτότητα και κατάλογο με πολλές ετικέτες από τη Νεμέα και την υπόλοιπη Πελοπόννησο, ανάμεσά τους και παλαιότερες εσοδείες. Είναι μια ακόμη ευκαιρία να παρατείνεις τη συζήτηση γύρω από το κρασί στο τραπέζι." 
             },
             {
                 image: "https://www.youweekly.gr/wp-content/uploads/2026/11/keranemehome.webp",
@@ -219,9 +228,9 @@ export default {
                 h3: "Διαμονή στη Νεμέα",
                 link: "https://www.youweekly.gr/article/entertainment/travel/kera-neme-wine-habitat-i-kyra-tis-nemeas-xerei-ti-simainei-pragmatiki-filoxenia",
                 list: [
+                    "<a href='https://www.youweekly.gr/article/entertainment/travel/kera-neme-wine-habitat-i-kyra-tis-nemeas-xerei-ti-simainei-pragmatiki-filoxenia'>Kera Neme Wine Habitat:</a> Φιλοξενία με επίκεντρο το κρασί και την οινική παράδοση.",
+                    "<a href='https://www.youweekly.gr/article/entertainment/travel/semeli-estate-ena-oinopoieio-kosmima-sti-nemea-pou-apogeionei-tin-ebeiria-tou-oinotourismou'>Semeli Estate Suites:</a> Διαμονή που συνδυάζεται με την οινοτουριστική εμπειρία του κτήματος.",
                     "<b>Terra Vinum Hotel:</b> Επιλογή διαμονής για ένα οινικό Σαββατοκύριακο.",
-                    "<b>Kera Neme Wine Habitat:</b> Φιλοξενία με επίκεντρο το κρασί και την οινική παράδοση.",
-                    "<b>Semeli Estate Suites:</b> Διαμονή που συνδυάζεται με την οινοτουριστική εμπειρία του κτήματος.",
                     "<b>Naias Nemeia:</b> Επιλογή φιλοξενίας για εξορμήσεις στα οινοποιεία.",
                     "<b>Leon Suites:</b> Διαμονή για την εξερεύνηση της ευρύτερης περιοχής.",
                 ]
@@ -263,6 +272,24 @@ export default {
             {
                 location: "Ναύπλιο",
                 description: "Ιδανική επιλογή για μια επιπλέον εκδρομή."
+            },
+        ],
+    },
+    unboxing: {
+        h2: "Unboxing experience",
+        p: "Ο Τάσος Δούσης μας παρουσιάζει ξεχωριστές ετικέτες",
+        videos: [
+            {
+                iframe: "https://www.youtube.com/embed/RkvczEzhfp8",
+                title: "Οινοποιείο Μπαραφάκα",
+                h3: "Οινοποιείο Μπαραφάκα - Νεμέα",
+                p: "Ο Τάσος Δούσης ανακαλύπτει τα κρασιά του Οινοποιείου Μπαραφάκα σε ένα ξεχωριστό wine unboxing",
+            },
+            {
+                iframe: "https://www.youtube.com/embed/ilSoFcqmWvU",
+                title: "Semeli Estate",
+                h3: "Semeli Estate - Νεμέα",
+                p: "Ο Τάσος Δούσης μάς μυεί στον κόσμο του κρασιού μέσα από τις δημιουργίες του Κτήματος Σεμέλη",
             },
         ],
     },
