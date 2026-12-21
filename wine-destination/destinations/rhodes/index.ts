@@ -102,15 +102,13 @@ export default {
                 content: "Στον Έμπωνα, η Ταβέρνα Μιχάλης, το Panorama Embonas και το Platanos Restaurant προσφέρουν τοπικά κρέατα, κατσικάκι, παραδοσιακές πίτες και αυθεντικές ροδίτικες γεύσεις. Στη Μεσαιωνική Πόλη, το Marco Polo Café, το Romeo Restaurant και το Nireas Restaurant συνδυάζουν την τοπική γαστρονομία με αξιόλογες επιλογές ελληνικών κρασιών." 
             },
             {
-                image: "https://www.youweekly.gr/wp-content/uploads/2026/11/stay-rhodos.webp",
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/ataviroshome.webp",
                 eyebrow: "Stay & Wine",
                 h3: "Διαμονή στη Ρόδο",
+                link: "https://www.youweekly.gr/article/entertainment/travel/ataviros-hotel-mia-afthentiki-ebeiria-filoxenias-kai-oinotourismou-stin-kardia-tis-oreinis-rodou",
                 list: [
-                    "<b>Kounaki Mountain Lodge:</b> Ορεινή διαμονή στον Έμπωνα, κοντά στους αμπελώνες του Αττάβυρου.",
-                    "<b>Ataviros Hotel:</b> Επιλογή φιλοξενίας στον Έμπωνα για οινικές εξορμήσεις.",
-                    "<b>Marco Polo Mansion:</b> Ατμοσφαιρική διαμονή στην Παλιά Πόλη.",
-                    "<b>10GR Boutique Hotel:</b> Boutique φιλοξενία στη Μεσαιωνική Πόλη.",
-                    "<b>Rodos Park Hotel:</b> Διαμονή στην πόλη της Ρόδου, ιδανική για συνδυασμό περιηγήσεων και οινοτουρισμού.",
+                    "<a href='https://www.youweekly.gr/article/entertainment/travel/ataviros-hotel-mia-afthentiki-ebeiria-filoxenias-kai-oinotourismou-stin-kardia-tis-oreinis-rodou' >Ataviros Hotel:</a> Μια αυθεντική εμπειρία φιλοξενίας και οινοτουρισμού στην καρδιά της ορεινής Ρόδου!",
+                    "Ξεχωριστή θέση στον χάρτη των οινοτουριστικών προορισμών της Ρόδου κατέχει ο Έμπωνας, ένα χωριό με μακρά παράδοση στην αμπελουργία και την παραγωγή κρασιού, χτισμένο στους πρόποδες του Ατταβύρου. Εκεί βρίσκεται το Ataviros Hotel, ένα κατάλυμα που συνδυάζει τις σύγχρονες ανέσεις με την τοπική γαστρονομία και την οινική κουλτούρα της περιοχής. Χάρη στην τοποθεσία και τη φιλοσοφία του, το ξενοδοχείο αποτελεί ιδανική βάση για περιηγήσεις στα οινοποιεία, γνωριμία με τους τοπικούς παραγωγούς και εξερεύνηση της ορεινής Ρόδου, απευθυνόμενο σε ταξιδιώτες που αναζητούν μια πιο ουσιαστική επαφή με τον τόπο, τις παραδόσεις και την παραγωγική του ιστορία",
                 ]
             },
         ],

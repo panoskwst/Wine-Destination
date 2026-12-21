@@ -89,12 +89,12 @@ export default {
                 cta: "Δες Εδώ →"
             },
             {
-                image: "https://www.youweekly.gr/wp-content/uploads/2026/11/gaiapeople.webp",
-                alt: "Gaia Wines",
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/aivalishome.webp",
+                alt: "Aivalis Boutique Winery",
                 kicker: "Νεμέα",
-                h3: "Gaia Wines",
-                content: "Ένα πρωτοποριακό οινοποιείο που αναδεικνύει τον πλούτο του ελληνικού αμπελώνα μέσα από ξεχωριστές ετικέτες.",
-                link: "https://www.youweekly.gr/article/entertainment/travel/gaia-wines-i-ellada-tou-krasiou-apo-tis-plagies-tis-nemeas-mechri-tin-ifaistieaki-santorini",
+                h3: "Aivalis Boutique Winery",
+                content: "Tο Aivalis Boutique Winery είναι ένα οικογενειακό οινοποιείο που έχει διαμορφώσει τη δική του ταυτότητα, επενδύοντας στις μικρές παραγωγές, την προσεκτική επιλογή των σταφυλιών και τη δημιουργία κρασιών με ιδιαίτερο χαρακτήρα.",
+                link: "https://www.youweekly.gr/article/entertainment/travel/aivalis-boutique-winery-i-nemea-apokalyptei-ton-pio-eklekto-oiniko-tis-charaktira",
                 cta: "Δες Εδώ →"
             },
         ],
