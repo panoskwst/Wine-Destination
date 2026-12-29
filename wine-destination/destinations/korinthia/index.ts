@@ -91,11 +91,12 @@ export default {
                 content: "Στον Λαλιώτη, η Osteria Greca, στον χώρο του Κτήματος Παπαργυρίου, συνδέει τη γαστρονομική εμπειρία με τα κρασιά της οικογένειας και μια ευρύτερη επιλογή ετικετών. Στο Κιάτο και στο Ξυλόκαστρο, οι παραθαλάσσιες ταβέρνες προσφέρονται για φρέσκα ψάρια και θαλασσινούς μεζέδες, συνοδεία τοπικών λευκών και ροζέ κρασιών. Στην ορεινή Κορινθία και ιδιαίτερα στον Φενεό, την τιμητική τους έχουν τα πιάτα με κρέας, τα μανιτάρια και τα εκλεκτά προϊόντα του τόπου, όπως η Φάβα Φενεού ΠΓΕ και τα Φασόλια Βανίλιες Φενεού ΠΓΕ." ,
             },
             {
-                image: "https://www.youweekly.gr/wp-content/uploads/2026/11/hermea_diamoni-scaled.webp",
+                image: "https://www.youweekly.gr/wp-content/uploads/2026/12/pool-1.webp",
+                link: "https://www.youweekly.gr/article/entertainment/travel/hermea-grand-mountain-villa-spa-apo-tous-abelones-tis-nemeas-sto-diko-sou-kelari-ston-feneo",
                 eyebrow: "Stay & Wine",
                 h3: "Διαμονή με φόντο την κορινθιακή φύση",
                 list: [
-                    "<b>Hermea Grand Mountain Villa & Spa – Στενό Φενεού:</b> Μια ιδιαίτερη πρόταση διαμονής που συνδυάζει την πολυτέλεια και την ευεξία με οργανωμένες οινικές εμπειρίες, όπως γευσιγνωσίες, γεύματα στον αμπελώνα, συμμετοχή στη διαδικασία οινοποίησης και, την κατάλληλη εποχή, στον τρύγο, κατόπιν συνεννόησης.",
+                    "<a href='https://www.youweekly.gr/article/entertainment/travel/hermea-grand-mountain-villa-spa-apo-tous-abelones-tis-nemeas-sto-diko-sou-kelari-ston-feneo'>Hermea Grand Mountain Villa & Spa – Στενό Φενεού</a><b>:</b> Μια ιδιαίτερη πρόταση διαμονής που συνδυάζει την πολυτέλεια και την ευεξία με οργανωμένες οινικές εμπειρίες, όπως γευσιγνωσίες, γεύματα στον αμπελώνα, συμμετοχή στη διαδικασία οινοποίησης και, την κατάλληλη εποχή, στον τρύγο, κατόπιν συνεννόησης.",
                 ]
             },
         ],
